@@ -53,6 +53,7 @@
 | [0567-permutation-in-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@
 | [3794-reverse-string-prefix](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [4006-count-valid-prefixes](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4006-count-valid-prefixes/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -172,4 +174,8 @@
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
 <!---LeetCode Topics End-->
