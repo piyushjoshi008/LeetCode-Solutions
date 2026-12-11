@@ -18,6 +18,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
 | [4020-elevator-requests-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4020-elevator-requests-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -109,6 +110,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3945-digit-frequency-score](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
 | [3959-check-good-integer](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3959-check-good-integer/) | Easy |
+| [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
