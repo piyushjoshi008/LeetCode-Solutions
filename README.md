@@ -37,6 +37,7 @@
 | [1051-height-checker](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@
 | [0567-permutation-in-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -71,6 +73,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4006-count-valid-prefixes](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Sliding Window
