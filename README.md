@@ -73,6 +73,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4006-count-valid-prefixes](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
@@ -111,6 +112,7 @@
 | [0223-rectangle-area](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0223-rectangle-area/) | Medium |
 | [0400-nth-digit](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0400-nth-digit/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3945-digit-frequency-score](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
 | [3959-check-good-integer](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
@@ -121,6 +123,7 @@
 | [0844-backspace-string-compare](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3959-check-good-integer](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [4020-elevator-requests-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4020-elevator-requests-i/) | Easy |
 ## Stack
