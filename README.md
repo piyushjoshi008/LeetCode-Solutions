@@ -113,6 +113,7 @@
 | [0400-nth-digit](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0400-nth-digit/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
+| [3908-valid-digit-number](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3908-valid-digit-number/) | Easy |
 | [3945-digit-frequency-score](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
 | [3959-check-good-integer](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
