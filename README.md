@@ -18,6 +18,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3903-smallest-stable-index-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
 | [4020-elevator-requests-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4020-elevator-requests-i/) | Easy |
 ## Hash Table
@@ -187,4 +188,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [4030-check-ascii-palindromic](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4030-check-ascii-palindromic/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3903-smallest-stable-index-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 <!---LeetCode Topics End-->
