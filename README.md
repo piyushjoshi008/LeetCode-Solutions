@@ -18,6 +18,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3875-construct-uniform-parity-array-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
 | [4020-elevator-requests-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4020-elevator-requests-i/) | Easy |
@@ -113,6 +114,7 @@
 | [0223-rectangle-area](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0223-rectangle-area/) | Medium |
 | [0400-nth-digit](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0400-nth-digit/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3875-construct-uniform-parity-array-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3908-valid-digit-number](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3908-valid-digit-number/) | Easy |
 | [3945-digit-frequency-score](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
