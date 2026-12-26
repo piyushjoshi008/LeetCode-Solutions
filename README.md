@@ -18,6 +18,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3996-even-number-of-knight-moves/) | Easy |
@@ -30,6 +31,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0496-next-greater-element-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0567-permutation-in-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -39,6 +41,7 @@
 | [1051-height-checker](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -127,6 +130,7 @@
 | [0844-backspace-string-compare](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3959-check-good-integer](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [4020-elevator-requests-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/4020-elevator-requests-i/) | Easy |
