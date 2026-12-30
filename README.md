@@ -116,6 +116,7 @@
 | ------- | ------- |
 | [0223-rectangle-area](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0223-rectangle-area/) | Medium |
 | [0400-nth-digit](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/0400-nth-digit/) | Medium |
+| [2469-convert-the-temperature](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/2469-convert-the-temperature/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3894-traffic-signal-color](https://github.com/piyushjoshi008/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
